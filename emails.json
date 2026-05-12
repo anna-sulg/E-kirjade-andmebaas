@@ -1,0 +1,497 @@
+[
+  {
+    "tyyp": "ham",
+    "teema": "kiire",
+    "keha": "Tsau! Sorri, mul on jube kiire, kas sa saaksid palun alt ukse lahti teha?"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Protokoll ja kokkuvõte: 2024. aasta strateegilise planeerimise ja meeskonnaülese koosoleku arutelupunktid, otsused ning täiendavad märkmed (lisatud manusena edasiseks ülevaatamiseks ja kinnitamiseks)",
+    "keha": "Tere, lisasime eelmise koosoleku märkmed manusena."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Re: Re: Fw: Your invoice",
+    "keha": "Hello, dear customer. You will find your invoice attached to the email."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Pilet 4821 Maksmata teenus",
+    "keha": "Tere Stebby klient. Teil on 13.04.2026 seisuga maksmata teenus. Palun tasuda makse suuruses 20 eurot aadressile EE13213215432535 selgituseks kirja teemas leitav pileti number."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Konto teavitus",
+    "keha": "Tere! Teie Pa\u200By\u200Bp\uFEFFal konto vajab tähelepanu. Palun logige sisse kasu\u200Btad\uFEFFes seda li\u200Bn\uFEFFki"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Account notice",
+    "keha": "Hello, valued customer! Please note that <b>Your account has been suspended</b>. Contact us and we will <b>renew your access for a small fee</b>"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Lõunasöök täna?",
+    "keha": "Hei! Kas sul on plaan lõunaks? Me mõtlesime minna 13:00 paiku. Liitud?"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Projekti uuendus – Q2 aruanne",
+    "keha": "Tere kõigile, saadan manusena Q2 projekti vahearuande. Palun vaadake üle enne reedest koosolekut. Tänan!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Puhkusegraafik juuli",
+    "keha": "Tere tiim, palun märkige oma juuli puhkusesoovid Google'i lehele hiljemalt 20. maiks. Aitäh!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Reminder: Team standup at 9am",
+    "keha": "Hi all, just a quick reminder that our daily standup is at 9am today. See you there!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Your order has been shipped",
+    "keha": "Hi, your order #48291 has been shipped and is on its way. Expected delivery: 3-5 business days. Track your package using the link below."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Meeting notes – April 15",
+    "keha": "Hi team, please find attached the notes from yesterday's meeting. Action items are highlighted in yellow. Let me know if anything is missing."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Arve nr 2024-0312",
+    "keha": "Tere, lisame manusena arve nr 2024-0312 summas 450 eurot. Palun tasuge 14 päeva jooksul. Küsimuste korral võtke ühendust."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Sünnipäevaõhtusöök reedel",
+    "keha": "Tere sõbrad! Kutsun teid oma sünnipäevaõhtusöögile reedel kell 19 restoran Leib Restosse. Palun andke teada, kas saate tulla!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "IT hooldus laupäeval",
+    "keha": "Lugupeetud kasutajad, teavitame, et laupäeval kell 02:00–06:00 toimub serveri hooldus. Sel ajal on süsteemid ajutiselt kättesaamatud."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Password reset request",
+    "keha": "Hi, we received a request to reset your password. Click the link below to set a new one. If you did not request this, you can safely ignore this email."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Welcome to the team!",
+    "keha": "Hi Maria, welcome aboard! We're thrilled to have you join us. Your first day is Monday the 21st. Please arrive at 9am and ask for John at reception."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Re: Contract review",
+    "keha": "Hi, I've reviewed the contract and left some comments in the document. The main concern is clause 7.3 – can we discuss this on Thursday's call?"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Küsimus tarneaja kohta",
+    "keha": "Tere! Tegin tellimuse kolm nädalat tagasi, aga pole veel midagi saanud. Kas saaksite kontrollida, mis toimub? Tellimuse number on TL-88234."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Conf call reedel kell 15",
+    "keha": "Tere Marta, kas reedel kell 15 sobib kõneks? Tahan arutada lepingu tingimusi enne allkirjastamist."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "ÕNNITLUSED! Olete võitnud 5000€",
+    "keha": "Kallis osaleja! Olete valitud meie igakuise loosimise võitjaks. Auhinna saamiseks klõpsake alloleval lingil ja sisestage oma andmed."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Teie pakk ootab – tasuge tarne",
+    "keha": "Tere! Teie pakk nr EE2948271 ootab tollis. Palun tasuge tollikulu 2,49 eurot järgmise lingi kaudu, vastasel juhul tagastatakse pakk."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Eksklusiivsed investeerimisvõimalused",
+    "keha": "Tere! Pakume teile ainulaadset võimalust investeerida ja teenida 300% tootlust 30 päevaga. Kohtade arv on piiratud – registreeruge kohe!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Teie Netflixi konto on blokeeritud",
+    "keha": "Kallis kasutaja, teie Netflixi konto on peatatud makseprobleemi tõttu. Palun uuendage oma makseandmed järgneva 24 tunni jooksul, et vältida konto sulgemist."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "You have been selected!",
+    "keha": "Congratulations! You have been randomly selected to receive a FREE iPhone 16 Pro. Just pay a small shipping fee of $4.99 to claim your prize. Offer expires in 24 hours!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Urgent: Your bank account needs verification",
+    "keha": "Dear customer, we have detected unusual activity on your account. Please verify your identity immediately by clicking the secure link below or your account will be frozen."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Make $5000 a week from home!",
+    "keha": "Hi there! Our proven system lets you earn thousands from the comfort of your own home. No experience needed. Join thousands of happy members today!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Your PayPal account is limited",
+    "keha": "We've noticed some unusual activity on your PayPal account. To restore full access, please confirm your information using the link below within 48 hours."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Exclusive offer for loyal customers",
+    "keha": "As a valued customer, you've been pre-approved for a $10,000 loan with 0% interest for the first 6 months. Click here to claim your offer before it expires!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Doctor-approved weight loss secret",
+    "keha": "Lose 20 pounds in 2 weeks with this one simple trick doctors don't want you to know! Click here for your free trial bottle while supplies last."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Tagasiside küsimustik – palun vastake",
+    "keha": "Tere! Oleme tänulikud, kui leiate paar minutit meie küsimustiku täitmiseks. Teie tagasiside aitab meil teenust parandada."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Bookclub – järgmine kohtumine 3. mail",
+    "keha": "Tere sõbrad! Järgmine raamatuklubi kohtumine toimub 3. mail kell 18:30 Anni pool. Raamat on Andrus Kivirähki \"Rehepapp\". Nägemiseni!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Arstiaeg kinnitatud",
+    "keha": "Tere! Teie arstiaeg on kinnitatud 22. aprillil kell 10:30 dr Tammeriga. Küsimuste korral helistage registratuuri numbril 5551234."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Interneti katkestus hoone 3. korrusel",
+    "keha": "Tere tiim, teavitame, et 3. korruse interneti katkestus on lahendatud. Kõik töötab taas normaalselt. Vabandame ebamugavuste pärast."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Re: Homework assignment clarification",
+    "keha": "Hi Professor, I just wanted to clarify whether the essay should be submitted as a PDF or Word document. Also, is the deadline still this Friday? Thank you!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Flight confirmation – TLL to HEL",
+    "keha": "Dear passenger, your booking is confirmed. Flight AY1234, departing Tallinn at 07:45 on May 10. Please check in online 24 hours before departure."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Subscription renewal reminder",
+    "keha": "Hi, your annual subscription to Adobe Creative Cloud will renew on May 15 for $59.99. No action is needed if you wish to continue. To cancel, visit your account settings."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Thesis draft – feedback needed",
+    "keha": "Hi Kaur, I've attached the latest draft of my thesis. Could you please review chapter 3? I'm not fully happy with the methodology section and would appreciate your input."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Kas homme töötad kontorist?",
+    "keha": "Hei Liisa! Kas homme oled kontoris? Tahaksin ühe asja üle kiirelt nõu pidada, aga kui töötad kodust, saame ka videoköne teha."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Parkimiskoha broneering",
+    "keha": "Tere, teavitame, et teie parkimiskoha broneering nr P-441 on kinnitatud alates 1. maist. Pargikaart toimetame postiga."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Tasuta nutitelefon teie operaatorilt",
+    "keha": "Lugupeetud klient! Olete kvalifitseerunud tasuta nutitelefoni saamiseks. Sisestage oma andmed järgneval lehel, et kinnitada oma identiteet ja saada auhind kätte."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Laen 48h jooksul ilma tagatiseta",
+    "keha": "Vajate raha kiiresti? Pakume laenu kuni 5000 eurot ilma tagatiseta ja krediidikontrollita. Raha teie kontol juba 2 tunni jooksul! Klõpsake kohe."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Teie digiallkiri vajab uuendamist",
+    "keha": "Lugupeetud kasutaja, teie ID-kaardi sertifikaat on aegunud. Palun klõpsake lingil ja järgige juhiseid oma digiallkirja taastamiseks."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Action required: Microsoft account",
+    "keha": "Your Microsoft account has been flagged for suspicious login attempts. To secure your account, please verify your credentials immediately using the link below."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Investment opportunity – 400% ROI guaranteed",
+    "keha": "Dear investor, our AI-powered trading platform guarantees a 400% return on investment within 60 days. Join over 50,000 satisfied investors. Limited spots available."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "You owe taxes – immediate action required",
+    "keha": "FINAL NOTICE: The IRS has filed a lawsuit against you for unpaid taxes. To avoid arrest, call our helpline immediately or click the link to pay your outstanding balance."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Uus töötaja – palun tervitage Karol Saaremetsa",
+    "keha": "Tere tiim! Meil on rõõm teatada, et alates esmaspäevast liitub meiega Karol Saaremetsa müügijuhi ametikohal. Palun tervitage teda soojalt!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Palgatõus kinnitatud",
+    "keha": "Tere Andres, hea meel teatada, et alates 1. juunist tõuseb teie kuupalk 200 euro võrra. Ametlik kiri järgneb eraldi."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Küsimus lepingu pikendamise kohta",
+    "keha": "Tere! Meie teenuslepingu tähtaeg läheneb. Kas soovite lepingut pikendada samadel tingimustel? Palun andke teada hiljemalt 30. aprilliks."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Conference registration confirmed",
+    "keha": "Hi, your registration for the Digital Innovation Summit 2026 is confirmed. The event takes place on June 5-6 in Tallinn. Your badge and schedule are attached."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Monthly newsletter – April 2026",
+    "keha": "Hello! Here's what's new this month: we launched two new features, hired three amazing people, and hit a major revenue milestone. Read more inside."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Quick question about the report",
+    "keha": "Hey, I had a quick question about the Q1 report you sent over. On page 4, the numbers for the EU market don't seem to add up – can you double check?"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Laste spordipäev – 10. mai",
+    "keha": "Lugupeetud lapsevanemad! Kool korraldab 10. mail spordipäeva. Palun registreeruge Stuudiumi kaudu hiljemalt 5. maiks ja kinnitage, kas laps osaleb."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Tartu Maratoni tulemused",
+    "keha": "Tere Jüri! Õnnitleme teid Tartu Maratoni lõpetamise puhul! Teie lõppaeg oli 3:42:15. Diplom on alla laetav aadressil tartumaraton.ee/tulemused."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Eelarve projekt – kommentaarid oodatud",
+    "keha": "Tere kõigile, lisasin jagatud kausta 2026. aasta eelarve projekti. Palun vaadake üle ja lisage kommentaarid Exceli faili enne neljapäeva kell 12."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Postipakk kinnipeetud tollis",
+    "keha": "Austatud saaja, teie rahvusvaheline pakk on kinnipeetud. Palun kinnitage oma aadress ja tasuge 1,99 euro suurune tarne tasu, et saada pakk kätte."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Krüptoraha signaalid – 1000% kasv!",
+    "keha": "Liituge meie ekspertide grupiga ja saage igapäevaseid bitcoini ja etheriumi ostu-müügisignaale. Esimene kuu tasuta! Ärge jääge rongist maha!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Teie elektrilepingu uuendamine",
+    "keha": "Lugupeetud klient! Teie elektrileping lõpeb varsti. Klõpsake lingil, et uuendada leping ja saada eksklusiivsed hinnad, mis kehtivad vaid 48 tundi."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Claim your $500 gift card now",
+    "keha": "You've been selected to receive a $500 Amazon gift card! Complete a short survey and claim your reward. Offer valid for the next 12 hours only. Don't miss out!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Your computer has a virus!",
+    "keha": "ALERT: Our systems have detected 3 viruses on your device. Click here immediately to download our free antivirus software and protect your personal data."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Enlarge your income with crypto",
+    "keha": "Hi friend! I was skeptical too, but after just 2 weeks I made $12,000 using this simple crypto bot. No trading experience needed. Try it free today!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Õhtusöök kolmapäeval – kas sobib?",
+    "keha": "Hei! Mõtlesin, et saaksime kolmapäeval õhtusöögile minna. Kas Pegasuse baar sobib? Umbes kell 19?"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Kodurenoveerimise pakkumine",
+    "keha": "Tere! Nagu lubasime, saadan manusena renoveerimistööde hinnapakkumise. Ootame teie vastust ja oleme valmis töid alustama juba sel kuul."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Raamatukogu tagastustähtaeg",
+    "keha": "Lugupeetud lugeja, teie laenutatud raamat \"Sapiens\" tuleb tagastada hiljemalt 25. aprilliks. Laenutust saate pikendada iseteenindusportaalis."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Job application received",
+    "keha": "Dear applicant, thank you for applying for the Senior Developer position at Stargate Labs. We've received your application and will be in touch within two weeks."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Dentist appointment reminder",
+    "keha": "Hi, this is a reminder that you have a dental appointment tomorrow at 2:30pm with Dr. Kask. Please arrive 10 minutes early. Call us if you need to reschedule."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Re: Budget approval",
+    "keha": "Hi, the budget for the Q3 marketing campaign has been approved at €15,000. Please go ahead and start planning. Finance has been notified."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Lasteaia uudiskiri – aprill 2026",
+    "keha": "Tere lapsevanemad! Aprilli uudiskirjas leiate infot maikuu ürituste, uue menüü ja lasteaia renoveerimistööde kohta. Head lugemist!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Garaaži müügileping",
+    "keha": "Tere! Saadan manusena garaaži müügilepingu projekti teie ülevaatamiseks. Palun andke teada, kui soovite muudatusi teha enne notariaalset tõestamist."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Training session tomorrow – Zoom link inside",
+    "keha": "Hi everyone, the onboarding training session is tomorrow at 10am. Here's the Zoom link: zoom.us/j/123456789. Please have your mic and camera ready."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Teie mobiilnumber on valitud loosimises",
+    "keha": "Palju õnne! Teie mobiilnumber on loositud ja te olete võitnud 2500-eurose reisipaketi. Auhinna aktiveerimiseks klõpsake lingil 24 tunni jooksul."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Soodushind ainult täna!",
+    "keha": "TÄNA AINULT: -80% kõigele! Kella 23:59-ni kehtiv suurim allahindlus aasta jooksul. Osta kohe ja säästa sadu eurosid. Varud piiratud!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Kinnisvara investeering – tulu 25% aastas",
+    "keha": "Tere! Pakume unikaalset võimalust investeerida Eesti kinnisvarasse väikese sissemaksega. Garanteeritud tootlus 25% aastas. Võtke ühendust juba täna!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Free trial: VPN service",
+    "keha": "Hi! Protect your privacy online with our award-winning VPN. Get 3 months FREE – no credit card required. Just enter your email and start browsing safely today!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "You have an unclaimed inheritance",
+    "keha": "Dear beneficiary, I am a legal representative writing on behalf of the estate of Mr. Joseph Williams, who left behind $4.5 million with no living relatives. You have been selected as the beneficiary. Please respond urgently."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Final warning: Account deletion in 24 hours",
+    "keha": "This is your final warning. Your account will be permanently deleted in 24 hours due to a terms of service violation. Click here to appeal this decision immediately."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Tuleviku planeerimise töötuba – registreerumine",
+    "keha": "Tere kolleegid! Kutsume teid 3. mai töötuppa, kus räägime meeskonna eesmärkidest järgmiseks poolaastaks. Palun registreeruge lingi kaudu hiljemalt 28. aprilliks."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Bonus kinnitatud – II kvartal",
+    "keha": "Tere! Teie II kvartali tulemusbonus on kinnitatud summas 350 eurot ja kantakse teie kontole koos maipalgaga."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Sõidukikulude hüvitis",
+    "keha": "Tere Kati! Teie aprilli sõidukikulude hüvitis summas 87,40 eurot on kinnitatud ja kantakse teie kontole hiljemalt 5. maiks."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Project deadline extended",
+    "keha": "Hi team, I'm happy to share that the client has agreed to extend the project deadline by two weeks. New deadline is May 28. Let's use the extra time wisely!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Interview scheduled – Thursday 2pm",
+    "keha": "Hi Sara, I'm pleased to confirm your interview for the UX Designer role on Thursday, April 20 at 2:00pm. The interview will be held via Google Meet. Looking forward to speaking with you."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Gym membership renewal",
+    "keha": "Hi, your gym membership expires on April 30. You can renew online or stop by the front desk. Members renewing before April 25 get one free personal training session."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Uus privaatsuspoliitika",
+    "keha": "Lugupeetud kasutaja! Oleme uuendanud oma privaatsuspoliitikat vastavalt GDPR nõuetele. Uue poliitikaga saate tutvuda meie kodulehel. Teenuse kasutamist jätkates nõustute uute tingimustega."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Külaline reedel – palun broneeri konverentsiruum",
+    "keha": "Tere Marika! Meil on reede pärastlõunal külaline partnerettevõttest. Kas saaksid palun broneerida konverentsitoa 2 kell 14:00–16:00?"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Oled võitnud nutikella!",
+    "keha": "Palju õnne, Peeter! Sina oled meie veebruari loosimise võitja ja saad tasuta Apple Watchi! Sisesta oma aadress järgneval lehel, et saata kingitus kätte."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Kohene tulu Amazoni kaudu",
+    "keha": "Tere! Tee kodus töötades Amazoni kaudu kuni 500 eurot päevas. Lihtne süsteem, nullrisk, ei pea midagi müüma. Esimesed 50 registreerujat saavad boonuse!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Teie Elisa arve on ületähtaegne",
+    "keha": "Lugupeetud klient, teie Elisa arve on tasumata. Tasumisega viivitamise vältimiseks klõpsake alloleval nupul ja sisestage oma makseandmed koheseks töötlemiseks."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Win a luxury vacation!",
+    "keha": "Congratulations! You've been selected to enter our sweepstakes for a 7-night luxury cruise for two. Just fill in your details to enter. No purchase necessary."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Your package could not be delivered",
+    "keha": "We attempted to deliver your package today but were unable to. Please confirm your delivery address and pay the €1.49 redelivery fee to reschedule your delivery."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Kingituse idee Marta sünnipäevaks",
+    "keha": "Hei! Marta sünnipäev on 15. mail. Me mõtlesime koguda koos kollektiivseks kingituseks – kas saaksid panustada 10 eurot? Anna mulle teada!"
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Kodukindlustus – leping lõpeb mais",
+    "keha": "Tere! Teie kodukindlustusleping lõpeb 31. mail. Võtke ühendust, et arutada lepingu pikendamist või uut pakkumist parimate hindadega."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Seminar on AI in HR – save the date",
+    "keha": "Hi, we'd like to invite you to our upcoming seminar on AI tools in HR on May 22 at 10am in Tallinn. Attendance is free. Register using the link below."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Re: Website launch timeline",
+    "keha": "Hi, following our call today, here's a summary: design finalized by April 25, dev handoff April 28, testing May 1-7, and launch May 10. Let me know if anything needs adjusting."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Ostukorv ootab – lõpeta ost",
+    "keha": "Tere! Jätsite meie poodi ostukorvi täis. Teie valitud tooted ootavad veel. Lõpetage ost siin: shop.ee/korv. Tooted on reserveeritud 24 tunni jooksul."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Küsitlus: Töötajate rahulolu 2026",
+    "keha": "Tere! Palume teid täita anonüümse rahuloluküsitluse. See võtab aega vaid 5 minutit ja aitab meil muuta töökeskkonda paremaks. Aitäh panuse eest!"
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Tasuta kindlustus – registreeru kohe",
+    "keha": "Lugupeetud klient! Saate tasuta elukindlustuse esimese aasta eest, kui registreerute täna. Klienditeenindaja võtab teiega ühendust 24 tunni jooksul."
+  },
+  {
+    "tyyp": "spam",
+    "teema": "Get rich quick with forex trading",
+    "keha": "Hello! Our forex signals have made hundreds of people millionaires. Join our VIP group for just $49/month and start making real money from anywhere in the world."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Thank you for your feedback",
+    "keha": "Hi, thank you for taking the time to fill out our customer satisfaction survey. Your responses help us improve our service. As a token of appreciation, here's a 10% discount on your next order."
+  },
+  {
+    "tyyp": "ham",
+    "teema": "Hotellibroneeringu kinnitus",
+    "keha": "Tere! Teie broneering hotellis Nordic Palace on kinnitatud. Sisseregistreerimine 12. mai kell 15:00, väljaregistreerimine 15. mai kell 12:00. Tuba on kahene."
+  }
+]
